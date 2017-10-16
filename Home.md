@@ -52,7 +52,7 @@ After you've installed `solr_wrapper`, run the quickstart install template:
 ```console
 $ mkdir projects
 $ cd projects
-$ rails new search_app -m https://raw.github.com/projectblacklight/blacklight/master/template.demo.rb
+$ rails new search_app -m https://raw.githubusercontent.com/Miamiohlibs/blacklight/master/template.demo.rb
       create  
       create  README.rdoc
       create  Rakefile
