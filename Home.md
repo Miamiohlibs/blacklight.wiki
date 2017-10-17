@@ -126,7 +126,20 @@ When you run the Rails generator for a new application, you can pass in the name
     ```
 
 ## Easy or Hard: After creating your new application
-1.  Make sure your Solr server is running.
+1. Before we start the Solr server, make sure the version of Solr is pegged at 6.6.1 by inspecting the .solr_wrapp.yml file. Solr v.7* seems to be conflicting with Blacklight.
+
+    ```console
+    $ nano .solr_wrapper.yml
+    ```
+    In this file you should see:
+    ```console
+    # Place any default configuration for solr_wrapper here
+    # port: 8983
+    ...
+    version: 6.6.1
+    ```
+
+2. Make sure your Solr server is running.
 
     ```console
     $ bundle exec solr_wrapper
