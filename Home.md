@@ -162,3 +162,5 @@ $ rake solr:marc:index MARC_FILE=(path to file)
 Note: To view your newly indexed data in Solr, you must check the "edismax" option at the bottom of the query interface in the Solr Admin, or add the following to the query URL: &defType=edismax
 
 See [[Configuring and Customizing Blacklight]] for information about how to customize the Blacklight user interface, search experience, and more.
+
+Sourced from https://github.com/projectblacklight/blacklight/wiki/Quickstart
